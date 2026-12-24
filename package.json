@@ -1,0 +1,23 @@
+{
+  "name": "bingo-nochebuena-wifi",
+  "version": "3.0.0",
+  "description": "Bingo de 90 bolas en red local (React + Vite + Node.js SSE) con bombo 3D, códigos QR, cartones virtuales y hojas imprimibles.",
+  "main": "src/server/index.js",
+  "scripts": {
+    "dev:server": "node src/server/index.js",
+    "dev:client": "vite --config src/client/vite.config.mjs",
+    "build": "vite build --config src/client/vite.config.mjs",
+    "start": "node src/server/index.js",
+    "start:open": "node src/server/index.js --open",
+    "test": "node script/test-e2e.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0"
+  },
+  "license": "MIT"
+}
