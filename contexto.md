@@ -25,8 +25,9 @@ rueda_bingo/
 │   ├── 01-arquitectura-y-red.md     # Flujo HTTP/SSE, detección IP Wi-Fi, puertos y QR
 │   ├── 02-reglas-y-motor-bingo.md   # Algoritmo de cartones 3x9, tiras, validación y rondas
 │   └── 03-interfaz-y-audio.md       # Bombo 3D, vistas React, responsive iOS/Android y audio
-├── script/                          # Scripts de ejecución y pruebas
+├── script/                          # Scripts de ejecución, deploy y pruebas
 │   ├── INICIAR_BINGO.bat            # Lanzador Windows (build si falta dist/ + arranque --open)
+│   ├── deploy_local.bat             # Pide comentario de commit y sube cambios a GitHub
 │   └── test-e2e.mjs                 # Suite E2E (motor, QR, API HTTP, rondas y claims)
 ├── src/
 │   ├── server/                      # Backend Node.js (cero dependencias externas)
@@ -71,9 +72,12 @@ npm run dev:client
 
 # Ejecutar tests E2E y validación de motor/QR/API
 npm test
+
+# Subir cambios locales a GitHub (pide mensaje de commit)
+npm run deploy
 ```
 
-En Windows también se puede hacer doble clic sobre `script/INICIAR_BINGO.bat`.
+En Windows también se puede hacer doble clic sobre `script/INICIAR_BINGO.bat` para jugar o sobre `script/deploy_local.bat` para subir cambios a GitHub.
 
 ---
 

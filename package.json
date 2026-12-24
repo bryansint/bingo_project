@@ -9,7 +9,8 @@
     "build": "vite build --config src/client/vite.config.mjs",
     "start": "node src/server/index.js",
     "start:open": "node src/server/index.js --open",
-    "test": "node script/test-e2e.mjs"
+    "test": "node script/test-e2e.mjs",
+    "deploy": "script\\deploy_local.bat"
   },
   "dependencies": {
     "react": "^19.0.0",
